@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background-image: url("https://img.freepik.com/premium-photo/beautiful-illustration-with-smoke-colorful-background_265989-17893.jpg?semt=ais_hybrid&w=740&q=80");
+            background-size: cover;
+            min-height: 79vh;
+        }
+
+        .parent-reg {
+            background-color: white;
+            width: 30%;
+            margin: 3% auto 0% auto;
+            text-align: center;
+            font-family: sans-serif;
+            padding: 0 10px 10px 10px;
+            border-radius: 10px;
+        }
+
+        .form-field {
+            margin: 5% 0%;
+        }
+
+        .form-field input {
+            padding: 10px;
+            width: 80%;
+            font-size: 0.8rem;
+            border: 1px solid rgba(0, 0, 0, 0.5);
+            border-radius: 5px;
+        }
+
+        .form-radio {
+            width: 85%;
+            margin: auto;
+            text-align: left;
+        }
+
+        .form-checkbox {
+            width: 85%;
+            margin: auto;
+            text-align: left;
+            margin-top: 10px;
+        }
+
+        .form-option {
+            width: 85%;
+            margin: auto;
+            margin-top: 3%;
+            text-align: left;
+        }
+
+        .form-textarea {
+            width: 85%;
+            margin: auto;
+            text-align: left;
+        }
+
+        .btn-grad {
+            background-image: linear-gradient(to right, #E55D87 0%, #5FC3E4 51%, #E55D87 100%);
+        }
+
+        .btn-grad {
+            margin: 10px;
+            padding: 15px 45px;
+            text-align: center;
+            text-transform: uppercase;
+            transition: 0.5s;
+            background-size: 200% auto;
+            color: white;
+            box-shadow: 0 0 20px #eee;
+            border-radius: 10px;
+            display: block;
+            outline: none;
+            border: none;
+        }
+
+        .btn-grad:hover {
+            background-position: right center;
+            color: #fff;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+    <form action="./login.html" class="parent-reg">
+        <h3>Registration Form</h3>
+        <div class="form-field">
+            <input type="text" placeholder="First Name" name="name"/>
+        </div>
+        <div class="form-field">
+            <input type="text" placeholder="Last Name" name="name"/>
+        </div>
+        <div class="form-field">
+            <input type="email" placeholder="Email" name="email"/>
+        </div>
+        <div class="form-field">
+            <input type="password" placeholder="Password" name="password"/>
+        </div>
+        <div class="form-field">
+            <input type="password" placeholder="Confirm Password" name="password"/>
+        </div>
+        <div class="form-field">
+            <input type="tel" placeholder="Mobile Number" name="phone"/>
+        </div>
+        <div class="form-radio">
+            Gender:
+            <input type="radio" id="gmale" name="gender" />
+            <label for="gmale">Male</label>
+            <input type="radio" id="gfemale" name="gender" />
+            <label for="gfemale">Female</label>
+        </div>
+        <div class="form-checkbox">
+            Education:
+            <input type="checkbox" name="10th" />10th
+            <input type="checkbox" name="inter" />Inter
+            <input type="checkbox" name="diploma" />Diploma
+            <input type="checkbox" name="btech" />Btech
+        </div>
+        <div class="form-option">
+            <select>
+                <option value="">Select City</option>
+                <option value="Hyderabad">Hyderabad</option>
+                <option value="Banglore">Banglore</option>
+                <option value="Chennai">Chennai</option>
+            </select><br /><br />
+        </div>
+        <div class="form-textarea">
+            <textarea name="message" rows="5" cols="30" placeholder="Address"></textarea>
+        </div>
+        <button class="btn-grad">Register</button>
+    </form>
+</body>
+
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background-image: url("https://img.freepik.com/premium-photo/beautiful-illustration-with-smoke-colorful-background_265989-17893.jpg?semt=ais_hybrid&w=740&q=80");
+            background-size: cover;
+            min-height: 69vh;
+        }
+
+        .parent-login {
+            background-color: white;
+            width: 25%;
+            margin: 15% auto 0% auto;
+            text-align: center;
+            font-family: sans-serif;
+            padding: 5px 10px 10px 10px;
+            border-radius: 10px;
+        }
+
+        .form-field {
+            margin: 5% 0%;
+        }
+
+        .form-field input {
+            padding: 10px;
+            width: 80%;
+            font-size: 0.8rem;
+            border: 1px solid rgba(0, 0, 0, 0.5);
+            border-radius: 5px;
+        }
+
+        .form-con {
+            width: 85%;
+            margin: auto;
+            text-align: left;
+        }
+
+        .form-regg {
+            font-weight: bold;
+        }
+
+        .btn-grad {
+            background-image: linear-gradient(to right, #a1c4fd 0%, #c2e9fb 51%, #a1c4fd 100%);
+        }
+
+        .btn-grad {
+            margin: 10px;
+            margin-left: 125px;
+            padding: 15px 45px;
+            text-align: center;
+            text-transform: uppercase;
+            transition: 0.5s;
+            background-size: 200% auto;
+            color: #2c3e50;
+            box-shadow: 0 0 15px rgba(194, 233, 251, 0.7);
+            border-radius: 10px;
+            display: block;
+            outline: none;
+            border: none;
+        }
+
+        .btn-grad:hover {
+            background-position: right center;
+            color: #2c3e50;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+    <form action="./biography.html" class="parent-login">
+        <h3>Login</h3>
+        <div class="form-field">
+            <input type="email" placeholder="Email" name="email"/>
+        </div>
+        <div class="form-field">
+            <input type="password" placeholder="Password" name="password"/>
+        </div>
+        <div class="form-con">
+            <a href="">Forget Password</a>
+        </div>
+        <div class="form-regg">
+            <p>Don't have an account! <a href="../Task1/index.html">Register</a></p>
+        </div>
+        <button class="btn-grad">Login</button>
+    </form>
+</body>
+
+</html>
